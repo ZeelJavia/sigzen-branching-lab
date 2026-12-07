@@ -1,2 +1,1 @@
-# sigzen-branching-lab
-Exercise: Introduction to Git
+# Sigzen Branching Lab
