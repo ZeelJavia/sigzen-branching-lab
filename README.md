@@ -1,1 +1,2 @@
-# Sigzen Branching Lab - Feature B
+# Sigzen Branching Lab - Feature A + Feature B
+
