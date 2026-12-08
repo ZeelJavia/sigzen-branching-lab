@@ -7,3 +7,8 @@ def trainee_feature():
         "status": "success",
         "message": "Trainee feature implemented"
     }
+# Project hooks
+
+def validate_trainee_name(name):
+    """Validate that the trainee name is not empty."""
+    return bool(name and name.strip())
