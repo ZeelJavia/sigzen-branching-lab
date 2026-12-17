@@ -1,0 +1,6 @@
+app_name = "sigzen_branching_lab"
+app_title = "Sigzen Branching Lab"
+app_publisher = "Sigzen"
+app_description = "Practice application for DevOps training"
+app_email = "dev@example.com"
+app_license = "MIT"
