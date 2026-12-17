@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sigzen-branching-lab"
+version = "0.0.1"
+description = "Practice Frappe application for Sigzen DevOps training"
+authors = [
+    {name = "Trainee"}
+]
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["sigzen_branching_lab"]
